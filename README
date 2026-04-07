@@ -1,0 +1,125 @@
+# 🛒 ShopEZ – E-Commerce Frontend Application
+
+## 📌 Project Overview
+ShopEZ is a frontend-only e-commerce web application designed to demonstrate core web development concepts using HTML5, CSS3, JavaScript (ES6), Bootstrap 5, and jQuery.
+
+The application allows users to browse products, view product details, manage a shopping cart, and simulate a checkout process. All data is handled on the client side using JSON and browser LocalStorage—no backend server is used.
+
+---
+
+## 🚀 Features
+
+- 🛍️ Product listing page
+- 🔍 Product details page
+- ➕ Add to cart functionality
+- 🛒 Shopping cart management
+- ❌ Remove items from cart
+- 💰 Cart total calculation
+- 🧾 Checkout form with order summary
+- 📱 Responsive UI using Bootstrap
+- 💾 Persistent cart using LocalStorage
+
+---
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Bootstrap 5
+- jQuery
+- JSON (for product data)
+- LocalStorage (for cart persistence)
+
+---
+
+---
+
+## 📄 Pages Description
+
+### 🏠 Home Page (`index.html`)
+- Displays featured products
+- Navigation bar
+- Category highlights
+- Footer section
+
+### 🛍️ Products Page (`products.html`)
+- Displays all products in a grid layout
+- Each product card includes:
+  - Image
+  - Name
+  - Price
+  - View Details button
+  - Add to Cart button
+
+### 🔎 Product Details Page (`product-details.html`)
+- Displays detailed information about a selected product:
+  - Large image
+  - Name
+  - Description
+  - Price
+  - Add to Cart button
+
+### 🛒 Cart Page (`cart.html`)
+- Displays all added products
+- Shows:
+  - Product name
+  - Quantity
+  - Price
+  - Remove button
+  - Total cart value
+
+### 🧾 Checkout Page (`checkout.html`)
+- User enters:
+  - Name
+  - Email
+  - Address
+- Displays order summary
+- Simulates order placement (no real payment integration)
+
+---
+
+## 📊 Product Data Structure
+
+### 🏠 Home Page (`index.html`)
+- Displays featured products
+- Navigation bar
+- Category highlights
+- Footer section
+
+### 🛍️ Products Page (`products.html`)
+- Displays all products in a grid layout
+- Each product card includes:
+  - Image
+  - Name
+  - Price
+  - View Details button
+  - Add to Cart button
+
+### 🔎 Product Details Page (`product-details.html`)
+- Displays detailed information about a selected product:
+  - Large image
+  - Name
+  - Description
+  - Price
+  - Add to Cart button
+
+### 🛒 Cart Page (`cart.html`)
+- Displays all added products
+- Shows:
+  - Product name
+  - Quantity
+  - Price
+  - Remove button
+  - Total cart value
+
+### 🧾 Checkout Page (`checkout.html`)
+- User enters:
+  - Name
+  - Email
+  - Address
+- Displays order summary
+- Simulates order placement (no real payment integration)
+
+---
+

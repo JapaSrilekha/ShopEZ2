@@ -1,0 +1,188 @@
+.container{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+}
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  padding: 15px 40px;
+  color: white;
+  position: fixed;   
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #f39c12;
+}
+.btn {
+    border-radius: 6px;
+    padding: 7px 14px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    height: 5vh;
+    color: white;
+    background-color: blue;
+    border-color: blue;
+
+    position: absolute;
+    left: 50%;                 
+    transform: translateX(-50%); 
+    bottom: 20px;              
+}
+
+/* Right Section */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Search Box */
+.search-box {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Cart Button */
+.cart-btn {
+  padding: 6px 12px;
+  background-color: #f39c12;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.cart-btn:hover {
+  background-color: #e67e22;
+}
+/* Home Section */
+.home {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1607082349566-187342175e2f') no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+/* Overlay effect */
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+/* Content */
+.home-content {
+  position: relative;
+  z-index: 1;
+}
+
+.home h1 {
+  font-size: 50px;
+}
+
+.home p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* Category Container */
+.categories {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card Base */
+.card {
+  width: 250px;
+  height: 180px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Overlay for text */
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Individual Background Images */
+.clothes {
+  background-image: url('https://www.have-clothes-will-travel.com/wp-content/uploads/2019/05/qtq80-7bsDUb.jpeg');
+}
+
+.electronics {
+  background-image: url('https://5.imimg.com/data5/SELLER/Default/2021/4/US/FX/DC/119904249/electronic-gadgets-500x500.jpg');
+}
+
+.makeup {
+  background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}

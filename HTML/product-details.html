@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopEZ | Product Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-VkYH5W2jpf4PRPIQpL9iP7V9YWf8nSuwWEmBz0tOv7kQj8gDgNq7hZWk1nQ0F6lm" crossorigin="anonymous" />
+    <link rel="stylesheet" href="../CSS/styles.css" />
+  </head>
+  <body>
+    <nav class="navbar sticky-top shadow-sm navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">ShopEZ</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="cart.html">
+                Cart <span class="badge bg-secondary" id="cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <div id="product-details" class="row">
+        <div class="col-12">
+          <div class="alert alert-info" role="alert">
+            Loading product details...
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="mt-auto">
+      <div class="container text-center">
+        <p class="mb-1">&copy; <span id="year"></span> ShopEZ. All rights reserved.</p>
+        <p class="text-muted-small">This is a frontend demo project that uses LocalStorage and JSON data.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-+bNomN3j4YKpLyYH3Nx5ixr9l9S0E1qgH7LMwHjkx4k=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-ZuFk6i9R2t1V7jH3aEYQ0GCC7GfY7lH2l7Qj7Fj7l9F+qk8+7mZmN1fmnP9zv2/v" crossorigin="anonymous"></script>
+    <script src="js/common.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+      $(document).ready(function () {
+        initCommon();
+        initProductDetailsPage();
+      });
+    </script>
+  </body>
+</html>
